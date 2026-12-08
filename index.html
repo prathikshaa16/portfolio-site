@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prathiksha V — Data Science, AI/ML & Software Engineering Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#0f172a',
+            muted: '#475569',
+            accent: '#2563eb',
+            surface: '#f8fafc'
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-surface text-ink antialiased selection:bg-blue-100 selection:text-blue-900">
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-5 h-16 flex items-center justify-between">
+      <a href="#top" class="font-semibold tracking-tight text-lg text-ink">Prathiksha V</a>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-muted">
+        <a href="#projects" class="hover:text-ink transition">Projects</a>
+        <a href="#skills" class="hover:text-ink transition">Skills</a>
+        <a href="#education" class="hover:text-ink transition">Education &amp; Research</a>
+        <a href="#contact" class="hover:text-ink transition">Contact</a>
+      </nav>
+      <a
+        href="https://github.com/prathikshaa16?tab=repositories"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="text-sm font-medium px-3.5 py-1.5 rounded-lg bg-ink text-white hover:bg-slate-800 transition"
+      >
+        GitHub
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="max-w-5xl mx-auto px-5 pt-16 pb-14 md:pt-24 md:pb-20">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-medium mb-5 border border-blue-100">
+        B.E. Data Science (VTU 2022 Scheme · 7th Sem → 8th Sem Internship) · Bengaluru, India
+      </div>
+      <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-ink leading-tight max-w-3xl">
+        Building AI/ML pipelines, intelligent apps, and data-driven software systems.
+      </h1>
+      <p class="mt-5 text-base sm:text-lg text-muted leading-relaxed max-w-3xl">
+        Computer Science Engineering (Data Science) undergraduate experienced in Python, Machine Learning,
+        Deep Learning, NLP, Computer Vision, Power BI Analytics, and software development—seeking
+        8th-semester Software Engineering, Full-Stack/Web Development, and AI/ML Engineering internships.
+      </p>
+
+      <div class="mt-8 flex flex-wrap items-center gap-3.5">
+        <a
+          href="#projects"
+          class="px-5 py-2.5 rounded-lg bg-accent text-white text-sm font-medium hover:bg-blue-700 transition"
+        >
+          View Projects
+        </a>
+        <a
+          href="./resume.pdf"
+          download="Prathiksha_V_Resume.pdf"
+          class="px-5 py-2.5 rounded-lg bg-white text-ink border border-slate-300 text-sm font-medium hover:bg-slate-50 transition"
+        >
+          Download Resume
+        </a>
+        <a
+          href="https://github.com/prathikshaa16"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="px-4 py-2.5 rounded-lg text-sm font-medium text-muted hover:text-ink border border-transparent hover:border-slate-200 transition"
+        >
+          GitHub Profile ↗
+        </a>
+        <a
+          href="https://www.linkedin.com/in/prathiksha-v-51a689290/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="px-4 py-2.5 rounded-lg text-sm font-medium text-muted hover:text-ink border border-transparent hover:border-slate-200 transition"
+        >
+          LinkedIn ↗
+        </a>
+      </div>
+      <p class="mt-3 text-xs text-slate-500">
+        Place your PDF resume at <code class="px-1.5 py-0.5 bg-slate-100 rounded">/resume.pdf</code> in the repository root so the download button works directly.
+      </p>
+    </section>
+
+    <!-- Featured Projects (4 Core Cards + All GitHub Repos Link) -->
+    <section id="projects" class="max-w-5xl mx-auto px-5 py-14 border-t border-slate-200">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Featured Projects</h2>
+          <p class="mt-1.5 text-sm sm:text-base text-muted">
+            Selected builds from <code class="text-slate-700">github.com/prathikshaa16</code> across computer vision, NLP, analytics, and data systems.
+          </p>
+        </div>
+        <a
+          href="https://github.com/prathikshaa16?tab=repositories"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-sm font-medium text-accent hover:underline shrink-0"
+        >
+          Browse all GitHub repositories →
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Project 1: BioVision -->
+        <article class="bg-white rounded-xl border border-slate-200 p-6 flex flex-col justify-between hover:border-slate-300 transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700 bg-blue-50 px-2.5 py-1 rounded">
+                Computer Vision &amp; rPPG
+              </span>
+              <span class="text-xs text-slate-500">May 2026</span>
+            </div>
+            <h3 class="text-xl font-semibold text-ink">BioVision — rPPG-Based Deepfake Detection</h3>
+            <p class="mt-2.5 text-sm text-muted leading-relaxed">
+              Forensic-grade deepfake detection system combining remote photoplethysmography (rPPG)
+              physiological signal analysis with spatio-temporal deep learning to catch subtle facial
+              and temporal inconsistencies across GAN- and diffusion-generated videos.
+            </p>
+            <div class="mt-4 p-3 rounded-lg bg-slate-50 border border-slate-100 text-xs text-slate-700 space-y-1">
+              <div><span class="font-semibold">Architecture:</span> MediaPipe + rPPG extraction, EfficientNetV2-S / CNN &amp; LSTM / ViT spatio-temporal modeling.</div>
+              <div><span class="font-semibold">Benchmarks &amp; Metrics:</span> Evaluated on large-scale deepfake benchmarks (e.g., DFDC, Celeb-DF v2) — <span class="italic">[Add final AUC / Accuracy / F1 figures]</span>.</div>
+            </div>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap gap-1.5 text-xs text-slate-600">
+              <span class="px-2 py-0.5 bg-slate-100 rounded">Python</span>
+              <span class="px-2 py-0.5 bg-slate-100 rounded">PyTorch</span>
+              <span class="px-2 py-0.5 bg-slate-100 rounded">MediaPipe</span>
+              <span class="px-2 py-0.5 bg-slate-100 rounded">rPPG / LSTM</span>
+            </div>
+            <a
+              href="https://github.com/prathikshaa16?tab=repositories"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-sm font-medium text-accent hover:underline"
+            >
+              Repo &amp; Paper ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 2: SourceBot-AI -->
+        <article class="bg-white rounded-xl border border-slate-200 p-6 flex flex-col justify-between hover:border-slate-300 transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700 bg-blue-50 px-2.5 py-1 rounded">
+                AI &amp; NLP Retrieval
+              </span>
+              <span class="text-xs text-slate-500">Feb 2026</span>
+            </div>
+            <h3 class="text-xl font-semibold text-ink">SourceBot-AI</h3>
+            <p class="mt-2.5 text-sm text-muted leading-relaxed">
+              AI-powered assistant built for intelligent data sourcing, natural language query
+              processing, and structured information retrieval to streamline research and lookup workflows.
+            </p>
+            <div class="mt-4 p-3 rounded-lg bg-slate-50 border border-slate-100 text-xs text-slate-700 space-y-1">
+              <div><span class="font-semibold">Focus:</span> Query parsing, source ranking/retrieval, and automated response synthesis.</div>
+              <div><span class="font-semibold">Highlights:</span> <span class="italic">[Add latency, precision, or supported source types from repo]</span>.</div>
+            </div>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap gap-1.5 text-xs text-slate-600">
+              <span class="px-2 py-0.5 bg-slate-100 rounded">Python</span>
+              <span class="px-2 py-0.5 bg-slate-100 rounded">NLP</span>
+              <span class="px-2 py-0.5 bg-slate-100 rounded">Information Retrieval</span>
+            </div>
+            <a
+              href="https://github.com/prathikshaa16?tab=repositories"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-sm font-medium text-accent hover:underline"
+            >
+              GitHub Repo ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 3: Equity Research Tool -->
+        <article class="bg-white rounded-xl border border-slate-200 p-6 flex flex-col justify-between hover:border-slate-300 transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700 bg-blue-50 px-2.5 py-1 rounded">
+                Financial Analytics &amp; NLP
+              </span>
+              <span class="text-xs text-slate-500">Apr 2026</span>
+            </div>
+            <h3 class="text-xl font-semibold text-ink">Equity Research Tool</h3>
+            <p class="mt-2.5 text-sm text-muted leading-relaxed">
+              Interactive financial equity research application for analyzing stock-market trends,
+              company performance metrics, and text/sentiment signals with visual charts.
+            </p>
+            <div class="mt-4 p-3 rounded-lg bg-slate-50 border border-slate-100 text-xs text-slate-700 space-y-1">
+              <div><span class="font-semibold">Pipeline:</span> Market data ingestion, Pandas indicator/trend computation, NLP insights, and interactive UI.</div>
+              <div><span class="font-semibold">Highlights:</span> <span class="italic">[Add tickers/datasets supported or key visual features]</span>.</div>
+            </div>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap gap-1.5 text-xs text-slate-600">
+              <span class="px-2 py-0.5 bg-slate-100 rounded">Python</span>
+              <span class="px-2 py-0.5 bg-slate-100 rounded">Streamlit</span>
+              <span class="px-2 py-0.5 bg-slate-100 rounded">Pandas</span>
+              <span class="px-2 py-0.5 bg-slate-100 rounded">NLP</span>
+            </div>
+            <a
+              href="https://github.com/prathikshaa16/Equity-Research-Tool"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-sm font-medium text-accent hover:underline"
+            >
+              GitHub Repo ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 4: Event Management Data Insights System -->
+        <article class="bg-white rounded-xl border border-slate-200 p-6 flex flex-col justify-between hover:border-slate-300 transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs font-semibold uppercase tracking-wider text-blue-700 bg-blue-50 px-2.5 py-1 rounded">
+                SQL &amp; BI Analytics
+              </span>
+              <span class="text-xs text-slate-500">Mar 2026</span>
+            </div>
+            <h3 class="text-xl font-semibold text-ink">Event Management Data Insights System</h3>
+            <p class="mt-2.5 text-sm text-muted leading-relaxed">
+              End-to-end analytics system tracking event performance, attendee engagement, and budget
+              allocation through structured SQL queries, Python preprocessing, and BI reporting.
+            </p>
+            <div class="mt-4 p-3 rounded-lg bg-slate-50 border border-slate-100 text-xs text-slate-700 space-y-1">
+              <div><span class="font-semibold">Workflow:</span> Relational schema &amp; SQL aggregations paired with interactive reporting dashboards.</div>
+              <div><span class="font-semibold">Highlights:</span> <span class="italic">[Add KPIs tracked or dataset scale]</span>.</div>
+            </div>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap gap-1.5 text-xs text-slate-600">
+              <span class="px-2 py-0.5 bg-slate-100 rounded">Python</span>
+              <span class="px-2 py-0.5 bg-slate-100 rounded">SQL</span>
+              <span class="px-2 py-0.5 bg-slate-100 rounded">Power BI</span>
+            </div>
+            <a
+              href="https://github.com/prathikshaa16/Event_Management_Data_Insights_System"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-sm font-medium text-accent hover:underline"
+            >
+              GitHub Repo ↗
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills Matrix -->
+    <section id="skills" class="max-w-5xl mx-auto px-5 py-14 border-t border-slate-200">
+      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">Skills Matrix</h2>
+      <p class="mt-1.5 text-sm sm:text-base text-muted">
+        Core tools and technologies across data science, deep learning, analytics, and software engineering.
+      </p>
+
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-xl border border-slate-200 p-5">
+          <h3 class="font-semibold text-ink text-base">Languages &amp; Core</h3>
+          <ul class="mt-3 space-y-2 text-sm text-muted">
+            <li><strong class="text-slate-800">Primary:</strong> Python, SQL</li>
+            <li><strong class="text-slate-800">Foundations:</strong> Data Structures &amp; Algorithms, C, Java, PHP</li>
+            <li><strong class="text-slate-800">Web Basics:</strong> HTML, CSS, JavaScript / TypeScript</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-xl border border-slate-200 p-5">
+          <h3 class="font-semibold text-ink text-base">ML, Deep Learning &amp; Analytics</h3>
+          <ul class="mt-3 space-y-2 text-sm text-muted">
+            <li><strong class="text-slate-800">Frameworks &amp; Vision:</strong> PyTorch, TensorFlow, CNN, EfficientNet-B4 / V2-S, BiLSTM / LSTM, MediaPipe, rPPG</li>
+            <li><strong class="text-slate-800">Text &amp; GenAI:</strong> NLP, Transformers, RAG / Retrieval workflows</li>
+            <li><strong class="text-slate-800">BI &amp; Compute:</strong> Power BI, DAX, Tableau, Pandas, MongoDB, Supabase, Parallel/GPU concepts</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-xl border border-slate-200 p-5">
+          <h3 class="font-semibold text-ink text-base">Web, Backend &amp; Tooling</h3>
+          <ul class="mt-3 space-y-2 text-sm text-muted">
+            <li><strong class="text-slate-800">App &amp; API Layer:</strong> REST APIs, React.js, Next.js, Django, FastAPI, Streamlit</li>
+            <li><strong class="text-slate-800">Developer Workflow:</strong> Git, GitHub, VS Code, Kaggle</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Internship Focus -->
+    <section id="education" class="max-w-5xl mx-auto px-5 py-14 border-t border-slate-200">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div>
+          <h2 class="text-2xl font-bold tracking-tight text-ink">Education</h2>
+          <div class="mt-5 bg-white rounded-xl border border-slate-200 p-5 space-y-4">
+            <div>
+              <div class="flex items-start justify-between gap-2">
+                <h3 class="font-semibold text-ink">Vemana Institute of Technology, Bengaluru</h3>
+                <span class="text-xs font-medium px-2.5 py-0.5 rounded bg-blue-50 text-blue-700">CGPA: 8.73</span>
+              </div>
+              <p class="text-sm text-muted mt-0.5">B.E. in Computer Science Engineering (Data Science) · VTU 2022 Scheme · 2023–Present</p>
+            </div>
+            <div class="pt-3 border-t border-slate-100 text-xs text-muted space-y-1">
+              <div><strong class="text-slate-700">Class XII (CBSE):</strong> Christ Academy Junior College, Bengaluru — 72.4% (2022–2023)</div>
+              <div><strong class="text-slate-700">Class X (ICSE):</strong> National Public School, Bengaluru — 95.2% (2020–2021)</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="text-2xl font-bold tracking-tight text-ink">8th-Semester Internship Focus</h2>
+          <div class="mt-5 bg-white rounded-xl border border-slate-200 p-5 space-y-3 text-sm text-muted leading-relaxed">
+            <p>
+              <strong class="text-ink">Target Roles:</strong> AI/ML Engineering Intern, Forward-Deployed / Backend / Full-Stack Software Engineering Intern, and Data Analytics Intern.
+            </p>
+            <p>
+              <strong class="text-ink">How I Work:</strong> I prioritize clean modular code, reproducible experiments, clear documentation, and practical end-to-end systems—from data ingestion and model evaluation to usable interfaces and dashboards.
+            </p>
+            <p class="text-xs text-slate-500 pt-1">
+              Research work spans multimodal rPPG deepfake detection, edge/Wi-Fi workload scheduling, IoT food-freshness ML, and blockchain network security.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section id="contact" class="max-w-5xl mx-auto px-5 py-14 border-t border-slate-200">
+      <div class="bg-white rounded-xl border border-slate-200 p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+        <div>
+          <h2 class="text-2xl font-bold tracking-tight text-ink">Get in Touch</h2>
+          <p class="mt-1.5 text-sm text-muted max-w-xl">
+            Open to 8th-semester internships and collaborative engineering or research opportunities.
+          </p>
+          <div class="mt-4 flex flex-wrap items-center gap-3 text-sm">
+            <span id="emailText" class="font-medium text-ink">prathikshaa.vr@gmail.com</span>
+            <button
+              type="button"
+              id="copyEmailBtn"
+              class="px-3 py-1 rounded-md border border-slate-300 text-xs font-medium text-slate-700 hover:bg-slate-50 transition"
+            >
+              Copy Email
+            </button>
+            <a
+              href="mailto:prathikshaa.vr@gmail.com"
+              class="text-xs font-medium text-accent hover:underline"
+            >
+              Send Mail ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-3">
+          <a
+            href="https://github.com/prathikshaa16"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-4 py-2 rounded-lg bg-ink text-white text-sm font-medium hover:bg-slate-800 transition"
+          >
+            GitHub
+          </a>
+          <a
+            href="https://www.linkedin.com/in/prathiksha-v-51a689290/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-4 py-2 rounded-lg border border-slate-300 text-ink text-sm font-medium hover:bg-slate-50 transition"
+          >
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 py-6 text-center text-xs text-slate-500">
+    <div class="max-w-5xl mx-auto px-5">
+      © <span id="year"></span> Prathiksha V · Built with semantic HTML &amp; Tailwind CSS
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const copyBtn = document.getElementById('copyEmailBtn');
+    const emailText = document.getElementById('emailText').textContent.trim();
+    copyBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(emailText);
+        copyBtn.textContent = 'Copied!';
+        setTimeout(() => (copyBtn.textContent = 'Copy Email'), 2000);
+      } catch {
+        copyBtn.textContent = emailText;
+      }
+    });
+  </script>
+</body>
+</html>
